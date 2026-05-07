@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
+    <title>Чистый лист — полное резюме</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <div class="container">
+        <div class="input-panel">
+            <div class="theme-panel">
+                <button class="theme-btn" onclick="setTheme('light')">☀️ LIGHT</button>
+                <button class="theme-btn" onclick="setTheme('dark')">🌙 DARK</button>
+                <button class="theme-btn" onclick="setTheme('auto')">🔄 AUTO</button>
+                <button class="lang-btn" onclick="setLang('ru')">RU</button>
+                <button class="lang-btn" onclick="setLang('en')">EN</button>
+            </div>
+            <h2 id="mainTitle">📄 ВВОД ДАННЫХ</h2>
+
+            <div class="section">
+                <div class="section-title" id="basicTitle">ОСНОВНОЕ</div>
+                <div class="field">
+                    <label id="nicknameLabel">НИКНЕЙМ / ИМЯ</label>
+                    <input type="text" id="nickname" placeholder="например: alex_dev">
+                </div>
+                <div class="field">
+                    <label id="headerLabel">ЗАГОЛОВОК</label>
+                    <input type="text" id="header" placeholder="например: Обо мне">
+                </div>
+                <div class="field">
+                    <label id="subheaderLabel">ПОДЗАГОЛОВОК</label>
+                    <input type="text" id="subheader" placeholder="например: Frontend-разработчик">
+                </div>
+                <div class="field">
+                    <label id="aboutLabel">О СЕБЕ</label>
+                    <!-- <textarea id="about" placeholder="Расскажите о себе..."></textarea> -->
+                    <textarea id="about" class="about-textarea" placeholder="Расскажите о себе..."></textarea>
+                </div>
+            </div>
+
+            <div class="section">
+                <div class="section-title" id="paragraphsTitle">ДОП. ПАРАГРАФЫ</div>
+                <div id="paragraphsContainer" class="simple-list"></div>
+                <button class="add-btn" onclick="addParagraph()" id="addParagraphBtn">+ ДОБАВИТЬ ПАРАГРАФ</button>
+            </div>
+
+            <div class="section">
+                <div class="section-title" id="educationTitle">ОБРАЗОВАНИЕ</div>
+                <div id="educationContainer" class="simple-list"></div>
+                <button class="add-btn" onclick="addEducation()" id="addEducationBtn">+ ДОБАВИТЬ ОБРАЗОВАНИЕ</button>
+            </div>
+
+            <div class="section">
+                <div class="section-title" id="skillsTitle">ПРОФ. НАВЫКИ</div>
+                <div id="skillsContainer" class="tags-container"></div>
+                <div class="input-row">
+                    <input type="text" id="skillInput" placeholder="например: JavaScript">
+                    <button onclick="addSkill()" id="addSkillBtn">+ ДОБАВИТЬ</button>
+                </div>
+                <div class="counter" id="skillsCounter">0 навыков</div>
+            </div>
+
+            <div class="section">
+                <div class="section-title" id="achievementsTitle">ДОСТИЖЕНИЯ</div>
+                <div id="achievementsContainer" class="tags-container"></div>
+                <div class="input-row">
+                    <input type="text" id="achievementInput" placeholder="например: Победитель хакатона 2024">
+                    <button onclick="addAchievement()" id="addAchievementBtn">+ ДОБАВИТЬ</button>
+                </div>
+                <div class="counter" id="achievementsCounter">0 достижений</div>
+            </div>
+
+            <div class="section">
+                <div class="section-title" id="interestsTitle">ИНТЕРЕСЫ (КАТЕГОРИИ)</div>
+                <div id="categoriesContainer"></div>
+                <button class="add-btn" onclick="addCategory()" id="addCategoryBtn">+ ДОБАВИТЬ КАТЕГОРИЮ</button>
+            </div>
+
+            <div class="section">
+                <div class="section-title" id="contactsTitle">КОНТАКТЫ</div>
+                <div id="contactsContainer" class="simple-list"></div>
+                <button class="add-btn" onclick="addContact()" id="addContactBtn">+ ДОБАВИТЬ КОНТАКТ</button>
+            </div>
+
+            <div style="display: flex; gap: 10px; margin-top: 10px;">
+                <button class="copy-main-btn" onclick="copyTextOnly()" id="copyBtn" style="flex: 1;">📋 СКОПИРОВАТЬ ВЕСЬ ТЕКСТ</button>
+                <button class="clear-btn" onclick="clearAllData()" id="clearBtn" style="flex: 1;">🗑️ ОЧИСТИТЬ ВСЁ</button>
+            </div>
+        </div>
+
+        <div class="output-panel">
+            <h2 id="outputTitle">📝 ПОЛУЧАЕТСЯ ТЕКСТ</h2>
+            <div class="pure-text" id="outputText">
+                <span id="emptyMsg" class="empty-message" style="display: none;"></span>
+            </div>
+        </div>
+    </div>
+
+    <div class="footer">
+        <span id="footerText">© 2026 CopyPaste</span>
+    </div>
+
+    <script src="js/translations.js"></script>
+    <script src="js/theme.js"></script>
+    <script src="js/data.js"></script>
+    <script src="js/paragraphs.js"></script>
+    <script src="js/education.js"></script>
+    <script src="js/skills.js"></script>
+    <script src="js/achievements.js"></script>
+    <script src="js/categories.js"></script>
+    <script src="js/contacts.js"></script>
+    <script src="js/render.js"></script>
+    <script src="js/storage.js"></script>
+    <script src="js/app.js"></script>
+</body>
+</html>

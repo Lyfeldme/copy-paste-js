@@ -1,0 +1,72 @@
+const translations = {
+    ru: {
+        mainTitle: "📄 ВВОД ДАННЫХ",
+        basicTitle: "ОСНОВНОЕ",
+        nicknameLabel: "НИКНЕЙМ / ИМЯ",
+        headerLabel: "ЗАГОЛОВОК",
+        subheaderLabel: "ПОДЗАГОЛОВОК",
+        aboutLabel: "О СЕБЕ",
+        paragraphsTitle: "ДОП. ПАРАГРАФЫ",
+        addParagraphBtn: "+ ДОБАВИТЬ ПАРАГРАФ",
+        educationTitle: "ОБРАЗОВАНИЕ",
+        addEducationBtn: "+ ДОБАВИТЬ ОБРАЗОВАНИЕ",
+        skillsTitle: "ПРОФ. НАВЫКИ",
+        addSkillBtn: "+ ДОБАВИТЬ",
+        achievementsTitle: "ДОСТИЖЕНИЯ",
+        addAchievementBtn: "+ ДОБАВИТЬ",
+        interestsTitle: "ИНТЕРЕСЫ (КАТЕГОРИИ)",
+        addCategoryBtn: "+ ДОБАВИТЬ КАТЕГОРИЮ",
+        contactsTitle: "КОНТАКТЫ",
+        addContactBtn: "+ ДОБАВИТЬ КОНТАКТ",
+        copyBtn: "📋 СКОПИРОВАТЬ ВЕСЬ ТЕКСТ",
+        clearBtn: "🗑️ ОЧИСТИТЬ ВСЁ",
+        clearConfirm: "Вы уверены? Все данные будут удалены без возможности восстановления.",
+        outputTitle: "📝 ПОЛУЧАЕТСЯ ТЕКСТ",
+        emptyMsg: "* здесь появится текст, который вы вводите слева *",
+        footerText: "© 2025 CleanSheet — конструктор визитки",
+        aboutText: "О СЕБЕ:",
+        educationText: "ОБРАЗОВАНИЕ:",
+        skillsText: "ПРОФЕССИОНАЛЬНЫЕ НАВЫКИ:",
+        achievementsText: "ДОСТИЖЕНИЯ:",
+        contactsText: "КОНТАКТЫ:",
+        contactLabel: "КОНТАКТ"
+    },
+    en: {
+        mainTitle: "📄 ENTER DATA",
+        basicTitle: "BASIC",
+        nicknameLabel: "NICKNAME / NAME",
+        headerLabel: "HEADER",
+        subheaderLabel: "SUBHEADER",
+        aboutLabel: "ABOUT ME",
+        paragraphsTitle: "ADDITIONAL PARAGRAPHS",
+        addParagraphBtn: "+ ADD PARAGRAPH",
+        educationTitle: "EDUCATION",
+        addEducationBtn: "+ ADD EDUCATION",
+        skillsTitle: "PROF. SKILLS",
+        addSkillBtn: "+ ADD",
+        achievementsTitle: "ACHIEVEMENTS",
+        addAchievementBtn: "+ ADD",
+        interestsTitle: "INTERESTS (CATEGORIES)",
+        addCategoryBtn: "+ ADD CATEGORY",
+        contactsTitle: "CONTACTS",
+        addContactBtn: "+ ADD CONTACT",
+        copyBtn: "📋 COPY ALL TEXT",
+        clearBtn: "🗑️ CLEAR ALL",
+        clearConfirm: "Are you sure? All data will be permanently deleted.",
+        outputTitle: "📝 RESULT TEXT",
+        emptyMsg: "* here will appear the text you enter on the left *",
+        footerText: "© 2025 CleanSheet — resume constructor",
+        aboutText: "ABOUT ME:",
+        educationText: "EDUCATION:",
+        skillsText: "PROFESSIONAL SKILLS:",
+        achievementsText: "ACHIEVEMENTS:",
+        contactsText: "CONTACTS:",
+        contactLabel: "CONTACT"
+    }
+};
+
+let currentLang = localStorage.getItem('lang') || 'ru';
+
+function saveLang(lang) {
+    localStorage.setItem('lang', lang);
+}
